@@ -1,0 +1,14 @@
+{
+  "updated_at": 0,
+  "primary_proxy": "http://20.235.56.94:8080",
+  "ranked": [
+    {
+      "proxy": "http://20.235.56.94:8080",
+      "ok": null,
+      "is_indian": true,
+      "country": "IN",
+      "latency_ms": null,
+      "remark": "Primary Indian proxy (will be audited automatically in background)"
+    }
+  ]
+}
